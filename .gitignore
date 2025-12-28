@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local folders
+dataset/
+venv/
+outputs/
+
+# Models
+models/*.h5
+models/*.pkl
+models/*.dat
+models/best_alpha.txt
+
+# Docs
+1.docx
